@@ -20,7 +20,7 @@ export default async function ActivityDetailPage({ params }: { params: Promise<{
       <Header />
       <main>
         {/* Violet Split Hero */}
-        <section className="mt-4 bg-[#7546E8] text-[#FFFFFF]">
+        <section className="bg-[#7546E8] pt-24 text-[#FFFFFF]">
           <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
             {parentScene && (
               <Link href={`/scenes/${parentScene.slug}`} className="inline-flex items-center gap-2 bg-[#000000] px-3.5 py-2 text-xs font-bold text-[#C5F451] transition-colors hover:bg-[#C5F451] hover:text-[#000000]">
