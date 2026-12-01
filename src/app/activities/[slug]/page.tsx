@@ -34,7 +34,7 @@ export default async function ActivityDetailPage({ params }: { params: Promise<{
         {parentScene && <div className="mb-3 inline-block bg-[#C5F451] px-2.5 py-0.5 text-xs font-bold uppercase tracking-wider text-[#0000]">Scene {parentScene.number} — {parentScene.name}</div>}
         <h1 className="text-3xl font-extrabold leading-tight sm:text-4xl lg:text-5xl">{activity.title}</h1>
         <p className="mt-4 text-lg font-medium leading-relaxed text-[#FFFFFF]/90">{activity.shortDescription}</p>
-        <div className="mt-8"><CornerFrame alt="{activity.imageAlt}" aspectClass="aspect-[16/9]" priority src="{activity.image}"/></div>
+        <div className="mt-8"><CornerFrame alt={activity.imageAlt} aspectClass="aspect-[16/9]" priority src={activity.image}/></div>
         <div className="mt-10 grid gap-8 md:grid-cols-12">
           <div className="space-y-6 md:col-span-7">
             <section><h2 className="text-xl font-extrabold text-[#C5F451] sm:text-2xl">Over deze activiteit</h2><p className="mt-3 text-base leading-relaxed text-[#FFFFFF]/90">{activity.detailedDescription}</p></section>
