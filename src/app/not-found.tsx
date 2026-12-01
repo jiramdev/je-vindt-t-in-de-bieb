@@ -1,0 +1,4 @@
+import Link from "next/link";
+import { Wordmark } from "@/components/Wordmark";
+import { SCENES } from "@/data/biebData";
+export default function NotFound(){return(<div className="min-h-screen bg-[#000000] px-4 py-8 text-[#FFFFFF]"><Wordmark href="/scenes/gaming" showSlogan/><main className="mx-auto my-12 max-w-3xl border border-[#C5F451] p-6"><h1 className="text-3xl font-extrabold">404 — Deze pagina bestaat niet.</h1><div className="mt-6 grid gap-3 sm:grid-cols-2">{SCENES.map(s=><Link key={s.slug} href={"/scenes/"+s.slug} className="bg-[#7546E8] p-3 font-bold">{s.number} — {s.name}</Link>)}</div></main></div>)}

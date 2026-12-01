@@ -1,0 +1,2 @@
+import Link from "next/link";
+export function Wordmark({href,showSlogan=false}:{href?:string;showSlogan?:boolean}){const c=<div className="inline-flex flex-col"><span className="text-lg font-extrabold tracking-tight text-[#FFFFFF] sm:text-xl">Je vindt ’t in de <span className="bg-[#C5F451] px-1.5 py-0.5 text-[#000000]">bieb</span></span>{showSlogan&&<span className="mt-1 text-xs font-medium uppercase tracking-widest text-[#C5F451]">Niet gezocht. Wel gevonden.</span>}</div>;return href?<Link href={href}>{c}</Link>:c}
