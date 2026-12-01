@@ -2,7 +2,8 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import { ArrowRight, Compass, QrCode } from "lucide-react";
 import { SCENES, getSceneBySlug, getActivitiesByScene } from "@/data/biebData";
-import { Wordmark } from "@/components/Wordmark";
+import { Header } from "@/components/Header";
+import { Footer } from "@/components/Footer";
 import { CornerFrame } from "@/components/CornerFrame";
 import { ActivityCard } from "@/components/ActivityCard";
 
@@ -17,14 +18,7 @@ export default async function ScenePage({ params }: { params: Promise<{ slug: st
 
   return (
     <div className="min-h-screen bg-[#000000] text-[#FFFFFF]">
-      <header className="border-b border-[#FFFFFF]/15">
-        <div className="mx-auto flex max-w-5xl items-center justify-between px-4 py-4 sm:px-6">
-          <Wordmark href="{`/scenes/${scene.slug}`}" showSlogan/>
-          <Link className="inline-flex items-center gap-1.5 border border-[#FFFFFF]/30 px-3 py-1.5 text-xs font-medium text-[#FFFFFF] hover:border-[#C5F451] hover:text-[#C5F451]" href="/qr">
-            <QrCode className="h-3.5 w-3.5 text-[#C5F451]"/><span>QR-codes</span>
-          </Link>
-        </div>
-      </header>
+      <Header />
       <main>
         <section className="border-b border-[#FFFFFF]/15 bg-[#7546E8] text-[#FFFFFF]">
           <div className="mx-auto max-w-5xl px-4 py-10 sm:px-6 sm:py-14">
@@ -71,7 +65,7 @@ export default async function ScenePage({ params }: { params: Promise<{ slug: st
           </div>
         </section>
       </main>
-      <footer className="border-t border-[#FFFFFF]/15 py-6 text-center text-xs text-[#FFFFFF]/60">Je vindt ’t in de bieb — Niet gezocht. Wel gevonden.</footer>
+      <Footer />
     </div>
   );
 }

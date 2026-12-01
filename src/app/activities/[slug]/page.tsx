@@ -2,7 +2,8 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import { ArrowLeft, Calendar, Clock, MapPin, Tag, CheckCircle2, Info } from "lucide-react";
 import { ACTIVITIES, getActivityBySlug, getSceneBySlug } from "@/data/biebData";
-import { Wordmark } from "@/components/Wordmark";
+import { Header } from "@/components/Header";
+import { Footer } from "@/components/Footer";
 import { CornerFrame } from "@/components/CornerFrame";
 import { InterestButton } from "@/components/InterestButton";
 
@@ -16,16 +17,7 @@ export default async function ActivityDetailPage({ params }: { params: Promise<{
 
   return (
     <div className="min-h-screen bg-[#000000] text-[#FFFFFF]">
-      <header className="border-b border-[#FFFFFF]/15">
-        <div className="mx-auto flex max-w-4xl flex-wrap items-center justify-between gap-4 px-4 py-4 sm:px-6">
-          <Wordmark href={parentScene ? `/scenes/${parentScene.slug}` : "/scenes/gaming"} />
-          {parentScene && (
-            <Link className="inline-flex items-center gap-2 bg-[#7546E8] px-3.5 py-2 text-xs font-bold text-[#FFFFFF] hover:bg-[#C5F451] hover:text-[#000000] sm:text-sm" href={`/scenes/${parentScene.slug}`}>
-              <ArrowLeft className="h-4 w-4"/><span>Terug naar {parentScene.name}</span>
-            </Link>
-          )}
-        </div>
-      </header>
+      <Header />
       <main className="mx-auto max-w-4xl px-4 py-8 sm:px-6 sm:py-12">
         {parentScene && <div className="mb-3 inline-block bg-[#C5F451] px-2.5 py-0.5 text-xs font-bold uppercase tracking-wider text-[#0000]">Scene {parentScene.number} — {parentScene.name}</div>}
         <h1 className="text-3xl font-extrabold leading-tight sm:text-4xl lg:text-5xl">{activity.title}</h1>
@@ -53,6 +45,7 @@ export default async function ActivityDetailPage({ params }: { params: Promise<{
           </aside>
         </div>
       </main>
+      <Footer />
     </div>
   );
 }
