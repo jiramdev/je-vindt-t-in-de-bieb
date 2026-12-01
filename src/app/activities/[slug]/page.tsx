@@ -27,10 +27,6 @@ export default async function ActivityDetailPage({ params }: { params: Promise<{
         </div>
       </header>
       <main className="mx-auto max-w-4xl px-4 py-8 sm:px-6 sm:py-12">
-        <div role="note" className="mb-6 flex items-start gap-2.5 border border-[#7546E8] bg-[#7546E8]/20 p-3.5 text-xs sm:text-sm">
-          <Info className="mt-0.5 h-4 w-4 shrink-0 text-[#C5F451]"/>
-          <p><strong>Demonstratie-inhoud:</strong> Deze activiteit, datum, locatie en prijs dienen als voorbeeld binnen het Proof of Concept <em>Je vindt ’t in de bieb</em>.</p>
-        </div>
         {parentScene && <div className="mb-3 inline-block bg-[#C5F451] px-2.5 py-0.5 text-xs font-bold uppercase tracking-wider text-[#0000]">Scene {parentScene.number} — {parentScene.name}</div>}
         <h1 className="text-3xl font-extrabold leading-tight sm:text-4xl lg:text-5xl">{activity.title}</h1>
         <p className="mt-4 text-lg font-medium leading-relaxed text-[#FFFFFF]/90">{activity.shortDescription}</p>

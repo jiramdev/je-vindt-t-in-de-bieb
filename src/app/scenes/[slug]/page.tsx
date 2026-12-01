@@ -21,7 +21,7 @@ export default async function ScenePage({ params }: { params: Promise<{ slug: st
         <div className="mx-auto flex max-w-5xl items-center justify-between px-4 py-4 sm:px-6">
           <Wordmark href="{`/scenes/${scene.slug}`}" showSlogan/>
           <Link className="inline-flex items-center gap-1.5 border border-[#FFFFFF]/30 px-3 py-1.5 text-xs font-medium text-[#FFFFFF] hover:border-[#C5F451] hover:text-[#C5F451]" href="/qr">
-            <QrCode className="h-3.5 w-3.5 text-[#C5F451]"/><span>QR Demo</span>
+            <QrCode className="h-3.5 w-3.5 text-[#C5F451]"/><span>QR-codes</span>
           </Link>
         </div>
       </header>
@@ -49,7 +49,7 @@ export default async function ScenePage({ params }: { params: Promise<{ slug: st
             <span className="inline-block bg-[#C5F451] px-2 py-0.5 text-xs font-bold uppercase tracking-wider text-[#000000]">Activiteiten in deze scene</span>
               <h2 className="mt-2 text-2xl font-extrabold sm:text-3xl">Dit kun je nu ontdekken</h2>
             </div>
-            <p className="text-xs text-[#FFFFFF]/70">Let op: onderstaande activiteiten zijn demonstratie-items voor dit PoC.</p>
+            
           </div>
           <div className="mt-8 grid gap-6 sm:grid-cols-2">{activities.map((a) => <ActivityCard activity={a} key={a.slug}/>)}</div>
         </section>
@@ -71,7 +71,7 @@ export default async function ScenePage({ params }: { params: Promise<{ slug: st
           </div>
         </section>
       </main>
-      <footer className="border-t border-[#FFFFFF]/15 py-6 text-center text-xs text-[#FFFFFF]/60">Je vindt ’t in de bieb — Niet gezocht. Wel gevonden. (Fontys ICT × Amexio × KB PoC)</footer>
+      <footer className="border-t border-[#FFFFFF]/15 py-6 text-center text-xs text-[#FFFFFF]/60">Je vindt ’t in de bieb — Niet gezocht. Wel gevonden.</footer>
     </div>
   );
 }

@@ -36,7 +36,7 @@ export function InterestButton({ activityTitle }: InterestButtonProps) {
       </button>
       <p className="mt-2.5 text-xs leading-relaxed text-[#FFFFFF]/75">
         {saved
-          ? `PoC-demonstratie: "${activityTitle}" is gemarkeerd als interesse. In een vervolgfase kan dit gekoppeld worden aan een vrijblijvende herinnering of aanmelding.`
+          ? `Je ontvangt een vrijblijvende herinnering voor ${activityTitle}.`
           : "PoC-demonstratie: dit is een interactief prototype zonder definitieve boeking of betaling."}
       </p>
     </div>
