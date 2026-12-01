@@ -13,7 +13,7 @@ export function Footer() {
             <p className="text-sm leading-relaxed text-[#FFFFFF]/75">
               Geen stoffige boekenkasten, maar een open creatieve hub voor gaming, beats, beweging en ontwerp. Stap binnen en ontdek wat bij jou past.
             </p>
-            <div className="inline-block bg-[#7546E8] px-3 py-1.5 text-xs font-bold uppercase tracking-wider text-[#FFFFFF]">
+            <div className="inline-block border border-[#C5F451] bg-[#000000] px-3 py-1.5 text-xs font-bold uppercase tracking-wider text-[#C5F451]">
               Vrije toegang voor 18–24 jaar
             </div>
           </div>
