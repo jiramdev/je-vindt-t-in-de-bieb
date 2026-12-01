@@ -7,21 +7,22 @@ import { Wordmark } from "./Wordmark";
 export function Header() {
   const pathname = usePathname();
   return (
-    <header className="sticky top-0 z-40 border-b border-[#FFFFFF]/15 bg-[#000000]/95 backdrop-blur">
-      <div className="mx-auto flex max-w-5xl flex-col gap-3 px-4 py-4 sm:flex-row sm:items-center sm:justify-between sm:px-6">
-        <Wordmark href="/scenes/gaming" showSlogan />
-        <nav aria-label="Hoofdnavigatie" className="flex flex-wrap items-center gap-1.5 sm:gap-2">
+    <div className="sticky top-3 z-50 px-3 sm:px-6">
+      <header className="mx-auto flex max-w-6xl flex-col gap-3 border border-[#FFFFFF]/20 bg-[#000000]/90 px-4 py-3 shadow-[0_12px_40px_rgba(0,0,0,0.85)] backdrop-blur-md md:flex-row md:items-center md:justify-between md:px-6">
+        <Wordmark href="/scenes/gaming" />
+        <nav aria-label="Scenes navigatie" className="flex items-center gap-1 overflow-x-auto pb-1 md:pb-0">
           {SCENES.map((s) => {
             const href = `/scenes/${s.slug}`;
             const active = pathname === href;
             return (
-              <Link key={s.slug} href={href} className={`px-2.5 py-1.5 text-xs font-bold transition-colors sm:px-3 sm:text-sm ${active ? "bg-[#C5F451] text-[#000000]" : "border border-[#FFFFFF]/20 text-[#FFFFFF] hover:border-[#7546E8] hover:bg-[#7546E8]"}`}>
-                <span className="mr-1 opacity-75">{s.number}</span>{s.name.split(" ")[0]}
+              <Link key={s.slug} href={href} className={`shrink-0 px-3.5 py-2 text-xs font-bold tracking-wide transition-all sm:text-sm ${active ? "bg-[#C5F451] text-[#000000]" : "text-[#FFFFFF]/80 hover:bg-[#7546E8] hover:text-[#FFFFFF]"}`}>
+                <span className={`mr-1.5 font-mono text-xs ${active ? "text-[#000000]" : "text-[#C5F451]"}`}>{s.number}</span>
+                {s.name.split(" ")[0]}
               </Link>
             );
           })}
         </nav>
-      </div>
-    </header>
+      </header>
+    </div>
   );
 }
